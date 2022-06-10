@@ -1,7 +1,24 @@
 # Somerville Infrastructure Services
 The Somerville cloud is deployed through OpenStack with Storage provided by Ceph
 
-* [OpenStack Wallaby](https://docs.openstack.org/wallaby/)
+* [OpenStack Wallaby](https://docs.openstack.org/wallaby/) - Available services:
+
+   * octavia
+   * heat
+   * nova
+   * barbican 
+   * cinderv3 
+   * heat-cfn 
+   * manilav2 
+   * keystone 
+   * placement 
+   * designate 
+   * manila
+   * nova_legacy 
+   * magnum
+   * neutron 
+   * glance
+
 * [Ceph Pacific](https://docs.ceph.com/en/latest/releases/pacific/) 
 
 # Somerville Hardware Resources
