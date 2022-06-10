@@ -14,4 +14,4 @@
 # Troubleshooting
 
 * [Requesting help](https://github.com/lsst-uk/somerville-operations/wiki/Support-Requests) - How to request support.
-* [FAQ]((https://github.com/lsst-uk/somerville-operations/wiki/FAQ) - A list of common questions and problems with (hopefully) answers.
+* [FAQ](https://github.com/lsst-uk/somerville-operations/wiki/FAQ) - A list of common questions and problems with (hopefully) answers.
