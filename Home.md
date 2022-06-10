@@ -11,6 +11,8 @@ This wiki hosts the user documentation and related reference material for the So
 
 * [User Guides](https://github.com/lsst-uk/somerville-operations/wiki/Somerville-User-Guides) - Instructions on how to operate your project on the cloud, request support, and related activities
 
+
+
 # Somerville namesake
 The cloud service is named  after [Mary Somerville](https://en.wikipedia.org/wiki/Mary_Somerville), and the logo is derived from figure 87 in her book, [Mechanism of the Heavens](https://archive.org/details/mechanismheaven01somegoog). 
 
