@@ -1,8 +1,17 @@
 # Getting Started
 
+* [Requesting a project](https://github.com/lsst-uk/somerville-operations/wiki/Requesting-A-Project) - Info on how to request access to Somerville resources
+   * [IRIS IAM](https://github.com/lsst-uk/somerville-operations/wiki/IRIS-IAM) - Info on how to register an account and setup groups for accessing your project on Somerville
+* [Launching an instance](https://github.com/lsst-uk/somerville-operations/wiki/Launch-Instances) - How to launch an instance using the Horizon web GUI or OpenStack CLI.
+* [Understanding networking](https://github.com/lsst-uk/somerville-operations/wiki/Networking) - Info on the Somerville network setup, and how to configure your instances to use it.
+* [Understanding storage](https://github.com/lsst-uk/somerville-operations/wiki/Storage) - Info on the types of storage offered on Somerville, how to use them, and how to manage them.
 
 # User Documentation
 
+* [Deploying with Heat](https://github.com/lsst-uk/somerville-operations/wiki/Heat-Deployment) - How to use Heat for deploying multiple instances.
+* [Deploying with Magnum](https://github.com/lsst-uk/somerville-operations/wiki/Magnum-Deployment) - How to use Magnum for deploying multiple instances.
 
 # Troubleshooting
 
+* [Requesting help](https://github.com/lsst-uk/somerville-operations/wiki/Support-Requests) - How to request support.
+* [FAQ]((https://github.com/lsst-uk/somerville-operations/wiki/FAQ) - A list of common questions and problems with (hopefully) answers.
