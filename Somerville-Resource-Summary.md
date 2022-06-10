@@ -1,5 +1,5 @@
 # Somerville Infrastructure Services
-The Somerville cloud is deployed through OpenStack with Storage provided by Ceph
+The Somerville cloud is deployed through OpenStack with Storage provided by Ceph.
 
 * [OpenStack Wallaby](https://docs.openstack.org/wallaby/) - Available services:
 
@@ -18,10 +18,10 @@ The Somerville cloud is deployed through OpenStack with Storage provided by Ceph
    * magnum
    * neutron 
    * glance
-
 * [Ceph Pacific](https://docs.ceph.com/en/latest/releases/pacific/) 
 
 # Somerville Hardware Resources
+The Somerville cloud provides ~500 vCPUS and 1.5PB of disk storage to users.
 
 * Controller nodes (x3, high availability deployment of services)
 * Hypervisors
