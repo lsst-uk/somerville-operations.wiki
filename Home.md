@@ -13,3 +13,7 @@ This wiki hosts the user documentation and related reference material for the So
 
 # Somerville namesake
 The cloud service is named  after [Mary Somerville](https://en.wikipedia.org/wiki/Mary_Somerville), and the logo is derived from figure 87 in her book, [Mechanism of the Heavens](https://archive.org/details/mechanismheaven01somegoog). 
+
+![Mary Somerville](https://github.com/lsst-uk/somerville-operations/blob/main/MarySomerville.png?raw=true)
+
+***
