@@ -7,7 +7,7 @@ This wiki hosts the user documentation and related reference material for the So
 
 * [Somerville resource summary](https://github.com/lsst-uk/somerville-operations/wiki/Somerville-Resource-Summary) - A list of the computing resources available through the cloud
 * [User Guides](https://github.com/lsst-uk/somerville-operations/wiki/Somerville-User-Guides) - Instructions on how to operate your project on the cloud, request support, and related activities
-* [List of Projects]((https://github.com/lsst-uk/somerville-operations/wiki/Somerville-Projects) - A list of the projects currently hosted on Somerville.
+* [List of Projects](https://github.com/lsst-uk/somerville-operations/wiki/Somerville-Projects) - A list of the projects currently hosted on Somerville.
 *
 
 # Somerville namesake
