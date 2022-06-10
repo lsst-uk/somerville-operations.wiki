@@ -1,0 +1,1 @@
+![](https://github.com/lsst-uk/somerville-operations/raw/main/somerville-logo.png?raw=true)
