@@ -5,9 +5,9 @@ The Somerville Cloud is a service built on OpenStack and Ceph to provide STFC fu
 # User Documentation
 This wiki hosts the user documentation and related reference material for the Somerville Cloud. Here you will find:
 
-* Somerville resource summary - A list of the computing resources available through the cloud
-* User Guides - Instructions on how to operate your project on the cloud, request support, and related activities
-* List of Projects - A list of the projects currently hosted on Somerville.
+* [Somerville resource summary](https://github.com/lsst-uk/somerville-operations/wiki/Somerville-Resource-Summary) - A list of the computing resources available through the cloud
+* [User Guides](https://github.com/lsst-uk/somerville-operations/wiki/Somerville-User-Guides) - Instructions on how to operate your project on the cloud, request support, and related activities
+* [List of Projects]((https://github.com/lsst-uk/somerville-operations/wiki/Somerville-Projects) - A list of the projects currently hosted on Somerville.
 *
 
 # Somerville namesake
