@@ -1,4 +1,5 @@
 ![Somerville Cloud](https://github.com/lsst-uk/somerville-operations/blob/main/somerville-logo.png?raw=true)
+
 The Somerville Cloud is a service built on OpenStack and Ceph to provide STFC funded scientific research projects with cloud computing resources that cater to database and data service use cases. The computing hardware has been funded by both [LSST:UK](https://www.lsst.ac.uk/) and [IRIS](https://www.iris.ac.uk/what-is-iris/), while the administrative effort is provided by the University of Edinburgh (through the [ACF](https://www.epcc.ed.ac.uk/hpc-services/advanced-computing-facility) and [WFAU](https://www.roe.ac.uk/ifa/wfau/)). 
 
 
