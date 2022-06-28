@@ -1,5 +1,5 @@
 # Projects Deployed on Somerville
 
    * Lasair - The [Lasair broker](https://lasair-iris.roe.ac.uk/) is one of 7 "community brokers" approved in a competitive process by the [LSST survey](https://www.lsst.org/) at the Rubin Observatory. The survey, starting in the next year and running for 10 years, will deliver millions of astrophysical alerts per night from the observatory in Chile, and Lasair will store them and provide sophisticated web and API access to UK and international scientists. Lasair is also built for custom streaming queries, so that scientists and their machines can get near-real-time alerts tailored to their own specific criteria.
-   * LSST Qserv - 
+   * LSST Qserv - The LSST QServ deployment is a clustered database 
    * VDFS - The [WSA (WFCAM Science Archive)](http://wsa.roe.ac.uk), [VSA (VISTA Science Archive)](http://vsa.roe.ac.uk), and [OSA (OmegaCAM Science Archive)](http://osa.roe.ac.uk). These contain the curated data products of multiple astronomy surveys and image data taken from ground based telescopes in Hawaii and Chile. These archives are then made available to researchers through websites and virtual observatory services also hosted on the cloud. In total the project will host ~.5PB of currated MS SQL Server databases (hosted on Ubuntu instances) and ~4PB of pixel data (stored on CephFS). 
