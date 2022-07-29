@@ -9,6 +9,7 @@
 # User Documentation
 
 * [Deploying with Heat](https://github.com/lsst-uk/somerville-operations/wiki/Heat-Deployment) - How to use Heat for deploying multiple instances.
+* [Deploying with Terraform](https://github.com/lsst-uk/somerville-operations/wiki/Terraform-Deployment) - How to use Terraform for deploying multiple instances.
 * [Deploying with Magnum](https://github.com/lsst-uk/somerville-operations/wiki/Magnum-Deployment) - How to use Magnum for deploying multiple instances.
 
 # Troubleshooting
