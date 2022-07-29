@@ -1,0 +1,11 @@
+# Getting Started using the Horizon Dashboard
+
+If you are unfamiliar with using OpenStack, the quickest way to get started is to login to the [Horizon Dashboard](https://somerville.ed.ac.uk/auth/login/?next=/). Once logged in you will be taken to an overview page which shows the current resource usage for your default project. The left hand menu provides a number of links which take you to GUI pages for creating and managing the different aspects of your cloud resources. To understand them all you should refer to the official OpenStack documentation here: (https://docs.openstack.org/horizon/latest/user/index.html)
+
+To get your first instance up and running click on the "Instances" button within the left menu, under the "Compute" section. From there you can find the "Launch Instance" button in the top right, which opens the dialog for creating an instance. Within the dialog you will need to fill out all the required fields, such as Instance Name (for easily identifying the VM you are creating), Source (choose an OS the VM will run), Flavour (the resource profile of the VM, cores/RAM and local storage), Networks, Key Pair (the ssh key you will use to login to the node), etc. Once you have set all the required fields click the "Launch Instance" button to start the VM running on the cloud. 
+
+Before launching your instances you should take some time to consider what your instances will need. This includes tasks like creating a local network which will connect them together, assigning storage volumes or CephFS shares, use of public IPs and related security, etc. All of these topics can be found in online documention. If you have any questions regarding exact implementation details and options on Somerville then please email the Somverville admin team.
+
+# Using the OpenStack CLI
+
+For more automated and progammatic access to launching instances and managing your project you can use the OpenStack CLI tools. The user documentation for these is here: (https://docs.openstack.org/newton/user-guide/common/cli-install-openstack-command-line-clients.html)
