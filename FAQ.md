@@ -1,3 +1,1 @@
-# FAQ
-
 Once we start getting questions that are asked frequently we'll add them here...
