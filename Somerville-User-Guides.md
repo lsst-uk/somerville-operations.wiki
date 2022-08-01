@@ -2,6 +2,7 @@
 
 * [Requesting a project](https://github.com/lsst-uk/somerville-operations/wiki/Requesting-A-Project) - Info on how to request access to Somerville resources
    * [IRIS IAM](https://github.com/lsst-uk/somerville-operations/wiki/IRIS-IAM) - Info on how to register an account and setup groups for accessing your project on Somerville
+   * [Acceptable Use Policy](https://github.com/lsst-uk/somerville-operations/wiki/SomervilleAUP) - Terms and conditions for using the Somerville Cloud
 * [Launching an instance](https://github.com/lsst-uk/somerville-operations/wiki/Launch-Instances) - How to launch an instance using the Horizon web GUI or OpenStack CLI.
 * [Understanding networking](https://github.com/lsst-uk/somerville-operations/wiki/Networking) - Info on the Somerville network setup, and how to configure your instances to use it.
 * [Understanding storage](https://github.com/lsst-uk/somerville-operations/wiki/Storage) - Info on the types of storage offered on Somerville, how to use them, and how to manage them.
