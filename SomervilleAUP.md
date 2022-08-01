@@ -1,0 +1,10 @@
+Somerville Cloud Acceptable Use Policy
+
+By registering as a Somerville Cloud user you shall be deemed to accept these conditions of use:
+1.	You shall only use the Somerville Cloud to perform work, or transmit or store data consistent with the stated goals and policies of IRIS and in compliance with these conditions of use.
+2.	You shall not use the Somerville Cloud for any unlawful purpose and not (attempt to) breach or circumvent any administrative or security controls. You shall respect copyright and confidentiality agreements and protect your Somerville Cloud credentials (e.g. private keys, passwords), sensitive data and files.
+3.	You shall immediately report any known or suspected security breach or misuse of the Somerville Cloud or Somerville Cloud credentials to the administrative team (Mark Holliman – [msh@roe.ac.uk](mailto:msh@roe.ac.uk), Greg Blow - [G.Blow@epcc.ed.ac.uk](https://github.com/lsst-uk/somerville-operations/wiki/G.Blow@epcc.ed.ac.uk)).
+4.	Use of the Somerville Cloud is at your own risk. There is no guarantee that the Somerville Cloud will be available at any time or that it will suit any purpose. There is no guarantee the data stored on the Somerville Cloud will be retained, backed up, or uncorrupted.
+5.	Logged information, including information provided by you for registration purposes, shall be used for administrative, operational, accounting, monitoring and security purposes only. This information may be disclosed to other organizations anywhere in the world for these purposes. Although efforts are made to maintain confidentiality, no guarantees are given.
+6.	The Somerville Cloud administrative team is entitled to regulate and terminate access for administrative, operational and security purposes and you shall immediately comply with their instructions.
+7.	You are liable for the consequences of any violation by you of these conditions of use.
