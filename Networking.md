@@ -1,6 +1,6 @@
 # Somerville OpenStack Networking
 
-Networking options can be setup and administered through both the [Horizon Dashboard](https://somerville.ed.ac.uk/project/networks/) of the OpenStack CLI interfaces.
+Networking options can be setup and administered through both the [Horizon Dashboard](https://somerville.ed.ac.uk/project/networks/) and the OpenStack CLI interfaces.
 
 By default, all instances can access the Internet, but are not publicly addressable themselves. In order to see your instances externally you will need to use a Floating IP.
 
