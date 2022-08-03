@@ -13,7 +13,7 @@ There are two shared networks visible to all projects on Somerville:
 
 # Floating IPs
 
-Each project can request publicly addressable Floating IPs for use with their instances. These will be limited in number, and projects should use them for gateway machines (to access their internal instances) and for public services (web servers, etc). You can manage these with the Floating IPs section under Networking in the Horizon Dashboard. 
+Each project will be given 3 publicly addressable IPs by default. If you require more, you can request floating IPs by emailing the admin team (<iris-somerville-admin@mlist.is.ed.ac.uk>). These will be limited in number, and projects should use them for gateway machines (to access their internal instances) and for public services (web servers, etc). You can manage these with the Floating IPs section under Networking in the Horizon Dashboard. 
 
 # Security Groups
 
