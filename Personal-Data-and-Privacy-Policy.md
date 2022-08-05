@@ -1,4 +1,4 @@
-* This policy applies to personal data about users of the Somerville Cloud. It relates to data gathered on the service itself. 
+This policy applies to personal data about users of the Somerville Cloud. It relates to data gathered on the service itself. 
 * We may store details of any aspects of service use, including, for example, the amount of processor time and storage space used by user accounts. This may include some personally identifiable data such as the network addresses you use to connect to the system. We will use this information to help us manage and administer the service, to review, analyse and improve its performance, security, its patterns of use, and to plan for the future.
 * This information will be available to appropriate members of the staff who are working on the Somerville Cloud. 
 * Periodically, the service may be examined by auditors acting on behalf of the system owners, UK Research and Innovation (UKRI). These may see your personal data. They will be acting under conditions of professional confidentiality.
