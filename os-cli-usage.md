@@ -26,3 +26,4 @@ Test setup with e.g. 'openstack image list'.
 ## Appendix
 
 https://computingforgeeks.com/install-and-configure-openstack-client-on-linux/ (It is not recommended to follow step 3 in this guide)
+https://stfc-cloud-docs.readthedocs.io/en/latest/howto/Use-the-command-line-with-IAM-Credentials.html
