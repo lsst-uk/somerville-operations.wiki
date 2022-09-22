@@ -11,9 +11,11 @@ Verify that openstack is now in PATH: 'which openstack'
 
 Log into somerville.ed.ac.uk.
 
-From the left navigation menu, select Project > API Access. 
+From the left navigation menu, select Identity > Application Credentials. 
 
-The dropdown menu 'Download OpenStack RC File' has two options: 'OpenStack clouds.yaml File' and 'OpenStack RC File'. Select one, then the other, to download both to your PC.
+Click the button on the right for "+ Create Application Credential". Fill out the sections to give the login credential a name, description (optional), secret (optional, auto-generated if not specified), expiration date, access role, and/or rules (see documentation in the window for details on the latter). If you need to make use of heat or create magnum clusters then tick the Unrestricted box. Then click the button to generate the credential.
+
+You will be given a new popup showing the credential details and buttons for downloading the openrc or clouds.yaml files. Choose one or both, and download them to the machine from which you will be interacting with OpenStack.
 
 Place clouds.yaml in '~/.config/openstack/'
 
