@@ -14,4 +14,8 @@
    * Separate RADOS/S3 gateway storage for Lasair?
    * ...?
 
-5. User questions/concerns
+5. Quotas and Capacity Dashboard
+
+   * IRIS WP1.2 - StackHPC developing a dashboard for users to see what's available.
+ 
+6. User questions/concerns
