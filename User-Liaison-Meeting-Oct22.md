@@ -12,6 +12,7 @@
 3. Firewall Status
 
    _Add page in wiki for diagnosing firewall issues_
+   _Investigate deploying a bastion host for users to hop through_
 
 4. User ideas for use of older Ceph storage (~.9PB across 8 nodes)
 
