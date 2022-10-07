@@ -21,6 +21,8 @@
    * Separate RADOS/S3 gateway storage for Lasair?
    * ...?
 
+   _Backup area makes most sense: setup, then discuss with projects which interface they want to use_
+
 5. Quotas and Capacity Dashboard
 
    * IRIS WP1.2 - StackHPC developing a dashboard for users to see what's available.
