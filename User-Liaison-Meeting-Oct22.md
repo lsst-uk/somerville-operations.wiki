@@ -6,7 +6,7 @@
    * HV migrations from old cloud into current system
    * At-risk periods: 
    * ETA for Object Store
-   
+      Mid October possibly, otherwise Nov
 3. Firewall Status
 4. User ideas for use of older Ceph storage (~.9PB across 8 nodes)
 
