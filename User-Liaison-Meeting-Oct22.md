@@ -7,9 +7,12 @@
    * At-risk periods: 
    * ETA for Object Store
       
-      Mid October possibly, otherwise end of month
+      _Mid October possibly, otherwise end of month_
 
 3. Firewall Status
+
+   _Add page in wiki for diagnosing firewall issues_
+
 4. User ideas for use of older Ceph storage (~.9PB across 8 nodes)
 
    * Backup area?
