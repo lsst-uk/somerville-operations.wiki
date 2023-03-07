@@ -13,13 +13,13 @@ Problem Scope determination:
       * Network problems: 
    
    * User Reported Incidents
-      * Admin team will check if the reported problem concurs with any ongoing problems reported by other sources (monitor, StackHPC)
-      * If the problem related to overall Cloud health (Controller daemons, Ceph health critical, network failures, etc), then they will email the Somerville User list with a warning about service disruption. If the problem is project specific they will only notify other members of that project with a warning about service disruption.
+      1. Admin team will check if the reported problem concurs with any ongoing problems reported by other sources (monitor, StackHPC)
+      2. If the problem related to overall Cloud health (Controller daemons, Ceph health critical, network failures, etc), then they will create a github issue briefly explaining the problem and email the Somerville User list with a warning about service disruption (including a link to the open issue).
+      3. If the problem is project specific they will only notify other members of that project with a warning about service disruption and include a link to the github issue documenting the problem. If the problem was reported on Slack (and the user did not create an issue themselves) then the admin team will create an issue to document and track the problem on this github.
+      4. Admin team will investigate and try to solve the problem, updating the issue ticket and iterating with the project team as needed until a resolution is found.
+      5. Any open issues will be discussed with the Somerville team a the bi-weekly service meetings.
+      6. Any issues that are closed will be moved into the "Review/QA" section of the Zenhub board for final discussion before being closed completely.
 
    * StackHPC Reported Incidents
       * Admin team will communicate with StackHPC to understand the scope of the incident. If the problem is related to overall Cloud health (Controller daemons, Ceph health critical, network failures, etc), then they will email the Somerville User list with a warning about service disruption. 
 
-## Incident Response
-The second objective of the admin team is to determine the incident 
-
-   * 
