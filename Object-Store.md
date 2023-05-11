@@ -2,7 +2,7 @@
 The STFC Cloud has a fairly comprehensive guide to using the Openstack Swift object store interface at https://stfc-cloud-docs.readthedocs.io/en/latest/Swift/index.html including use through the Horizon dashboard, CLI and Python SDK.
 
 # S3
-As an alternative to the Swift API, the same Ceph object store can be accessed using the S3 API. This is documented at https://docs.ceph.com/en/quincy/radosgw/s3/
+As an alternative to the Swift API, the same Ceph object store can be accessed using the S3 API. This is documented at https://docs.ceph.com/en/latest/radosgw/s3/
 
 ## Authentication
 In order to authenticate to the S3 API, you will require an AWS-style access key. This can be obtained from Keystone using the Openstack CLI as follows:
