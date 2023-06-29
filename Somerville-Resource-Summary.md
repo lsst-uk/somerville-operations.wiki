@@ -1,7 +1,7 @@
 # Somerville Infrastructure Services
 The Somerville cloud is deployed through OpenStack with Storage provided by Ceph.
 
-* [OpenStack Wallaby](https://docs.openstack.org/wallaby/) - Available services:
+* [OpenStack Yoga](https://docs.openstack.org/yoga/) - Available services:
 
    * octavia
    * heat
@@ -21,16 +21,17 @@ The Somerville cloud is deployed through OpenStack with Storage provided by Ceph
 * [Ceph Pacific](https://docs.ceph.com/en/latest/releases/pacific/) 
 
 # Somerville Hardware Resources
-The Somerville cloud provides ~500 vCPUS and 1.5PB of disk storage to users.
+The Somerville cloud provides ~1000 vCPUS and 2.5PB of disk storage to users.
 
 * Controller nodes (x3, high availability deployment of services)
 * Hypervisors
    
-   * 4 x Dual AMD EPYC 7702 64-Core Processors, 1TB RAM
+   * 8 x Dual AMD EPYC 7702 64-Core Processors, 1TB RAM
+   * 4 x Dual Intel 28-core processors, 256GB RAM
 
 * Ceph Storage
 
-   * ~1PB HDD storage, serving image volumes, storage volumes, and CephFS over Manila
+   * ~2PB HDD storage, serving image volumes, storage volumes, and CephFS over Manila
    * ~100TB SDD storage, serving storage volumes
 
 * Networking
