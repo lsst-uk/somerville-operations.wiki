@@ -5,6 +5,15 @@ This page contains the notes taken from meetings with Somerville Projects to ass
 Current Resources:
 * 350 cores, 850GB RAM, 285TB of HDD backed volumes
 
+Production cluster
+ Uses Ceph HDD volumes for data storage (50TB at present across 5 works)
+ 
+Development cluster
+  Configrued to develop automated deployment along the model of the production cluster
+
+Test cluster
+  Presently configured to use Ceph HDD for data storage on workers and Ceph SSD for data volumes on czar and utility nodes.
+
 Planned resources:
 By 2024 - 50 node cluster (32 cores/64GB RAM), 2TB local SSD per node (or equivalent Ceph SSD). Each node capable of trawling 1TB in 10s.
 
