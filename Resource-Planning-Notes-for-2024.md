@@ -25,6 +25,8 @@ Flat files - not clear if these are included in RSP or Qserv quotas.
 
 ## Lasair
 * Cassandra needs ephemeral SSD
+
 * Galera cluster needs Ceph SSD
+
 * Sherlock instances need Ceph SSD (5TB each)
 
