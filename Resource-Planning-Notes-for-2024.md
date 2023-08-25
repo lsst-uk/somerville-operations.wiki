@@ -22,3 +22,9 @@ Multiple test clusters to determine proper specs. Bare metal is of interest, wou
 
 Notes:
 Flat files - not clear if these are included in RSP or Qserv quotas. 
+
+## Lasair
+Cassandra needs ephemeral SSD
+Galera cluster needs Ceph SSD
+Sherlock instances need Ceph SSD (5TB each)
+
