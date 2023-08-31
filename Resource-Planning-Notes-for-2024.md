@@ -30,3 +30,9 @@ Flat files - not clear if these are included in RSP or Qserv quotas.
 
 * Sherlock instances need Ceph SSD (5TB each)
 
+## RSP
+* Ideal is 50 concurrent users - 400 cores, 1.5TB RAM, 10TB HDD ceph volumes, 50 IP addresses (used by Magnum?Kubernetes)(can be reduced if we go to Cluster API), 200 Volumes (about 50-200GB per volume)
+
+* Need to know volume of science data, currently unknown. Currently accounts for 100TB out of 110TB of volumes. But si these live here? Or is this simply a dev thing, and the data will live in a different project?
+
+ 
