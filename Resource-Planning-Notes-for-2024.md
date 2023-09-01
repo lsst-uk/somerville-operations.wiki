@@ -30,6 +30,8 @@ Flat files - not clear if these are included in RSP or Qserv quotas.
 
 * Sherlock instances need Ceph SSD (5TB each)
 
+2024 Projections: 95 instance, 490 vCPU, 2.3TB RAM, 3.1TB Ceph HDD, 45TB Ceph SSD, 11TB Ephemeral HDD, 10TB Ephemeral SSD, 22 Floating IP
+
 ## RSP
 * Ideal is 50 concurrent users - 400 cores, 1.5TB RAM, 10TB HDD ceph volumes, 50 IP addresses (used by Magnum?Kubernetes)(can be reduced if we go to Cluster API), 200 Volumes (about 50-200GB per volume)
 
