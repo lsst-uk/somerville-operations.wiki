@@ -40,4 +40,7 @@ At least 5 HVs with local SSD for Cassandra (preferably 6)
 
 * Need to know volume of science data, currently unknown. Currently accounts for 100TB out of 110TB of volumes. But si these live here? Or is this simply a dev thing, and the data will live in a different project?
 
+## VSA
+
+## TiDES (Chris Frohmaier)
  
