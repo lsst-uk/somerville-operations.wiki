@@ -1,7 +1,8 @@
 # Resource Planning
 This page contains the notes taken from meetings with Somerville Projects to assess their planned needs in the 2023-2024 period, allowing us to update our IRIS RSAP funding submission accordingly.
 
-## QServ
+## Science Data Curation (QServ/ Butler)
+
 Current Resources:
 * 350 cores, 850GB RAM, 285TB of HDD backed volumes
 
