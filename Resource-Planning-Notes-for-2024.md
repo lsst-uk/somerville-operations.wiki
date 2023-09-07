@@ -88,6 +88,8 @@ Special: 4-8 SSDs per HV, size TBD (minimum of 2TB)
 
 16 x Ceph nodes (based on previous purchase specs) = Rack space total of 32U, 32 network ports
 
+1 x 32 port 100GBps leaf switch, with cables to connect to both spine switches
+
 ***
 
 **Current empty capactiy**:
