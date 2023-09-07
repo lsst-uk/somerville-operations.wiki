@@ -42,10 +42,18 @@ At least 5 HVs with local SSD for Cassandra (preferably 6)
 
 ## VSA
 
+Current: 4 cores, 16GB, 450TB Ceph HDD volumes
+
+Future: 36 cores, 128GB, 2.5PB Ceph HDD volumes
+
 ## Gaia
 
 Current: 250 core, 350GB RAM, 200TB Ceph volume
+
 End of 2024: 700 cores, 1TB RAM, 500TB Ceph volume/or Object store (with preferred Ceph SSD for ~10% of that). Interest in Ironic. Local SSDs for high-use spark tables, up to 15TB of ephemeral SSD per HV. 
 
 ## TiDES (Chris Frohmaier)
  
+Current: 24 cores, 64GB, 15TB Ceph HDD volumes
+
+Future: 36 cores, 128GB, 30TB Ceph HDD volumes
