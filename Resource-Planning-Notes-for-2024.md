@@ -70,7 +70,7 @@ Special: 4-8 SSDs per HV, size TBD (minimum of 2TB)
 
 23 x 128 core HVs with 512GB RAM and 4-8 SSDs = Rack space total of 23U, 46 network ports
 
-16 x Ceph nodes (based on previous purchase specs) = Rack space total of 64U, 32 network ports
+16 x Ceph nodes (based on previous purchase specs) = Rack space total of 32U, 32 network ports
 
 **Current empty capactiy**:
 
