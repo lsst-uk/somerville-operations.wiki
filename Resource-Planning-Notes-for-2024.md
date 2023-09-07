@@ -20,7 +20,7 @@ Test cluster
   Presently configured to use Ceph HDD for data storage on workers and Ceph SSD for data volumes on czar and utility nodes.
 
 Planned resources:
-By 2024 - 50 node cluster (32 cores/64GB RAM), 2TB local SSD per node (or equivalent Ceph SSD). Each node capable of trawling 1TB in 10s.
+By 2024 - 50 node cluster (32 cores/64GB RAM), 2TB local SSD per node (or equivalent Ceph SSD). Each node capable of trawling 1TB in 10s. 10TB Ceph HDD storage per node = 500TB.
 
 Special Requests:
 Multiple test clusters to determine proper specs. Bare metal is of interest, would need 64 core 128GB (256GB), 2 x 2TB SSD. Index creation and ingestion tests should take a few hours, would get reasonable info. 
@@ -72,9 +72,11 @@ Future: 36 cores, 128GB, 30TB Ceph HDD volumes
 
 **Adding all the project requests up totals to adding these resources to Somerville**:
 
-~2,900 cores, 6.2TB RAM, 2.5PB Ceph HDD
+~2,900 cores, 6.2TB RAM, 3PB Ceph HDD
 
 Special: 4-8 SSDs per HV, size TBD (minimum of 2TB)
+
+Notes: QServ has a significant "unknown" for their storage needs. 10TB per worker and 50 workers, but it is unclear how much of that should be local SSD, Ceph SSD, and Ceph HDD.
 
 ***
 
@@ -86,9 +88,7 @@ Special: 4-8 SSDs per HV, size TBD (minimum of 2TB)
 
 * Ephemeral SSD configs should be compared for price and capacity, with at least 4 disks per HV to allow optimal use of CPUs and RAM. 
 
-16 x Ceph nodes (based on previous purchase specs) = Rack space total of 32U, 32 network ports
-
-1 x 32 port 100GBps leaf switch, with cables to connect to both spine switches
+14 x Ceph nodes (based on previous purchase specs) = Rack space total of 28U, 28 network ports
 
 ***
 
@@ -104,3 +104,9 @@ Network: 34 100Gpbs Ports
 | HSNetwork Ports | 6 | 14 | 8 | 6 |
 
 ***
+
+***New capacity needed***
+
+2 x 32 port 100GBps leaf switches, with cables to connect to both spine switches
+
+Ideally another rack...
