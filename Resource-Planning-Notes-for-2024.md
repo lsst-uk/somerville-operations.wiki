@@ -79,8 +79,11 @@ Rack: 59U
 Network: 34 100Gpbs Ports
 
 | Resource | Rack1 | Rack2 | Rack3 | Rack4 |
+
 | --- | --- | --- | --- | --- |--- |
+
 | Rack Units | 13 | 12 | 16 | 18 |
+
 | HSNetwork Ports | 6 | 14 | 8 | 6 |
 
 
