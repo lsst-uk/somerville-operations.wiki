@@ -48,7 +48,7 @@ Future: 36 cores, 128GB, 2.5PB Ceph HDD volumes
 
 ## Gaia
 
-Current: 250 core, 350GB RAM, 200TB Ceph volume
+Current (at Cambridge): 250 core, 350GB RAM, 200TB Ceph volume
 
 End of 2024: 700 cores, 1TB RAM, 500TB Ceph volume/or Object store (with preferred Ceph SSD for ~10% of that). Interest in Ironic. Local SSDs for high-use spark tables, up to 15TB of ephemeral SSD per HV. 
 
@@ -57,3 +57,22 @@ End of 2024: 700 cores, 1TB RAM, 500TB Ceph volume/or Object store (with preferr
 Current: 24 cores, 64GB, 15TB Ceph HDD volumes
 
 Future: 36 cores, 128GB, 30TB Ceph HDD volumes
+
+## Total estimates
+
+Adding all the project requests up totals to adding these resources to Somerville:
+
+~2,900 cores, 6.2TB RAM, 2.5PB Ceph HDD
+
+Special: 4-8 SSDs per HV, size TBD (minimum of 2TB)
+
+Those figures translate into:
+
+23 x 128 core HVs with 512GB RAM and 4-8 SSDs = Rack space total of 23U, 46 network ports
+
+16 x Ceph nodes (based on previous purchase specs) = Rack space total of 64U, 32 network ports
+
+Current empty capactiy:
+
+
+
