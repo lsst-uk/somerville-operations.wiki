@@ -60,7 +60,7 @@ Current (8 user DR3 system at Cambridge): 250 core, 350GB RAM, 200TB Ceph volume
 
 End of 2024 (24 user DR3 system at Somerville) : 700 cores, 1TB RAM, 500TB Ceph volume/or Object store (with preferred Ceph SSD for ~10% of that). Interest in Ironic. Local SSDs for high-use spark tables, up to 15TB of ephemeral SSD per HV. 
 
-Openstack configuration at Cambridge is pinned to specific hypervisors to give predictable resource allocation. Would need similar configuration at Somerville, OR pre-emptable batch jobs and reservations provided by Openstack Blazar (in theory). 
+Openstack configuration at Cambridge is static allocation of specific hypervisors to give predictable resource allocation. Would need similar configuration at Somerville, OR pre-emptable batch jobs and reservations provided by Openstack Blazar (in theory). 
 
 Current system is IO bound. Experimenting with ways to get the data as close as possible to the compute.
 Number of cores, memory and IO bandwidth in hypervisors is more important than raw CPU clock speed.  
