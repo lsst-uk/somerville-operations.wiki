@@ -1,6 +1,10 @@
 # Resource Planning
 This page contains the notes taken from meetings with Somerville Projects to assess their planned needs in the 2023-2024 period, allowing us to update our IRIS RSAP funding submission accordingly.
 
+
+
+***
+
 ## Science Data Curation (QServ/ Butler)
 
 Current Resources:
@@ -24,6 +28,7 @@ Multiple test clusters to determine proper specs. Bare metal is of interest, wou
 Notes:
 Flat files - not clear if these are included in RSP or Qserv quotas. 
 
+***
 ## Lasair
 * Cassandra needs ephemeral SSD
 
@@ -35,29 +40,34 @@ Flat files - not clear if these are included in RSP or Qserv quotas.
 
 At least 5 HVs with local SSD for Cassandra (preferably 6)
 
+***
 ## RSP
 * Ideal is 50 concurrent users (based on DMTN-135) - 400 cores, 1.5TB RAM, 40TB HDD ceph volumes, 50 IP addresses (used by Magnum?Kubernetes)(can be reduced if we go to Cluster API), 200 Volumes (about 50-200GB per volume)
 
 * Need to know volume of science data, currently unknown. Currently accounts for 100TB out of 110TB of volumes. But si these live here? Or is this simply a dev thing, and the data will live in a different project?
 
+***
 ## VSA
 
 Current: 4 cores, 16GB, 450TB Ceph HDD volumes
 
 Future: 36 cores, 128GB, 2.5PB Ceph HDD volumes
 
+***
 ## Gaia
 
 Current (at Cambridge): 250 core, 350GB RAM, 200TB Ceph volume
 
 End of 2024: 700 cores, 1TB RAM, 500TB Ceph volume/or Object store (with preferred Ceph SSD for ~10% of that). Interest in Ironic. Local SSDs for high-use spark tables, up to 15TB of ephemeral SSD per HV. 
 
+***
 ## TiDES (Chris Frohmaier)
  
 Current: 24 cores, 64GB, 15TB Ceph HDD volumes
 
 Future: 36 cores, 128GB, 30TB Ceph HDD volumes
 
+***
 ## Total estimates
 
 **Adding all the project requests up totals to adding these resources to Somerville**:
@@ -65,6 +75,8 @@ Future: 36 cores, 128GB, 30TB Ceph HDD volumes
 ~2,900 cores, 6.2TB RAM, 2.5PB Ceph HDD
 
 Special: 4-8 SSDs per HV, size TBD (minimum of 2TB)
+
+***
 
 **Those figures translate into**:
 
@@ -75,6 +87,8 @@ Special: 4-8 SSDs per HV, size TBD (minimum of 2TB)
 * Ephemeral SSD configs should be compared for price and capacity, with at least 4 disks per HV to allow optimal use of CPUs and RAM. 
 
 16 x Ceph nodes (based on previous purchase specs) = Rack space total of 32U, 32 network ports
+
+***
 
 **Current empty capactiy**:
 
@@ -87,3 +101,4 @@ Network: 34 100Gpbs Ports
 | Rack Units | 13 | 12 | 16 | 18 | 
 | HSNetwork Ports | 6 | 14 | 8 | 6 |
 
+***
