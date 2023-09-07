@@ -60,19 +60,19 @@ Future: 36 cores, 128GB, 30TB Ceph HDD volumes
 
 ## Total estimates
 
-Adding all the project requests up totals to adding these resources to Somerville:
+**Adding all the project requests up totals to adding these resources to Somerville**:
 
 ~2,900 cores, 6.2TB RAM, 2.5PB Ceph HDD
 
 Special: 4-8 SSDs per HV, size TBD (minimum of 2TB)
 
-Those figures translate into:
+**Those figures translate into**:
 
 23 x 128 core HVs with 512GB RAM and 4-8 SSDs = Rack space total of 23U, 46 network ports
 
 16 x Ceph nodes (based on previous purchase specs) = Rack space total of 64U, 32 network ports
 
-Current empty capactiy:
+**Current empty capactiy**:
 
 
 
