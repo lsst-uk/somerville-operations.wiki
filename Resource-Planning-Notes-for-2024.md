@@ -87,3 +87,6 @@ Network: 34 100Gpbs Ports
 | HSNetwork Ports | 6 | 14 | 8 | 6 |
 
 
+| foo | bar |
+| --- | --- |
+| baz | bim |
