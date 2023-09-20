@@ -9,9 +9,9 @@ The Somerville Cloud is a service built on OpenStack and Ceph to provide STFC fu
 # Service Announcements 
 Upcoming downtimes, services upgrades, and related events include:
 
-* **__October 16-18__**: Service node OS updates from CentOS8 to Rocky9. Expected impact is minimal, with possible short service disruptions as the service nodes are taken offline (one at a time) to update the OS. There will also be some performance impact on the Ceph cluster during the upgrade process as theCeph nodes are taken lffline one at a time to upgrade their OS.
-* **October 23-25**: Hypervisor node upgrades from CentOS8 to Rocky9. Instances which can be live migrated will see no little/no disruption. Instances using ephemeral storage will need to be shutdown while their HV is updated and then restarted once the update is complete.
-* **November 27-30**: Somerville OpenStack upgrade from version Yoga to version Antelope. Major disruption to service availability as upgrades are performed on all service hosts and HVs. Services will be considered "at-risk" for the entirity of the of the upgrade window, though existing instances and deployments should remain online for most of the time. Instances using ephemeral disk will see downtimes when their HVs are upgraded.
+* **<u>October 16-18</u>**: Service node OS updates from CentOS8 to Rocky9. Expected impact is minimal, with possible short service disruptions as the service nodes are taken offline (one at a time) to update the OS. There will also be some performance impact on the Ceph cluster during the upgrade process as theCeph nodes are taken lffline one at a time to upgrade their OS.
+* **<u>October 23-25</u>**: Hypervisor node upgrades from CentOS8 to Rocky9. Instances which can be live migrated will see no little/no disruption. Instances using ephemeral storage will need to be shutdown while their HV is updated and then restarted once the update is complete.
+* **<u>November 27-30</u>**: Somerville OpenStack upgrade from version Yoga to version Antelope. Major disruption to service availability as upgrades are performed on all service hosts and HVs. Services will be considered "at-risk" for the entirity of the of the upgrade window, though existing instances and deployments should remain online for most of the time. Instances using ephemeral disk will see downtimes when their HVs are upgraded.
 
 # User Documentation
 This wiki hosts the user documentation and related reference material for the Somerville Cloud. Here you will find:
