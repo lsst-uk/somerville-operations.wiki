@@ -1,3 +1,6 @@
+### Security Note
+Access to the full set of Somerville OpenStack API endpoints is restricted to a list of known IP addresses. These already include a number of University VPN subnets and project requested addresses. If you are getting a timeout error while trying to access one of the endpoints, please create and issue here noting your IP and what you are trying to access. We will try to accomodate these requests as much as possible.
+
 ### Install Openstack client
 Using pip, install the OpenStack client with:
 
