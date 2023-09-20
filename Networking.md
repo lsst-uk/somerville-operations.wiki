@@ -15,6 +15,8 @@ There are two shared networks visible to all projects on Somerville:
 
 Each project will be given 3 publicly addressable IPs by default. If you require more, you can request floating IPs by emailing the admin team (<iris-somerville-admin@mlist.is.ed.ac.uk>). These will be limited in number, and projects should use them for gateway machines (to access their internal instances) and for public services (web servers, etc). You can manage these with the Floating IPs section under Networking in the Horizon Dashboard. 
 
+All Somerville public addresses sit behind a firewall which restricts access to some ports to known addresses. This includes SSH access to instances with public IPs. If you require more open access, please create an issue here with the port you wish to open, then range it should be opened to, and the reason for opening it. 
+
 # Security Groups
 
 OpenStack security groups act like firewall rules for limiting access to/from instances. The default security group will allow all outgoing traffic but limits incoming traffic to port 22 for SSH. If you need to open up ports to outside access, or control access within your local networks, then you will need to create and manage your Security Groups accordingly.
