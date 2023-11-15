@@ -14,7 +14,7 @@ Somerville storage comes in three main types:
 
 # Storage Issues and Incidents
 
-Users should report any problems they encounter with storage on their instances to the Somerville admin team via email or Slack. This includes possible performance issues or connectivity issues. Once we have established the nature of the issue we will create an issue on this repo for tracking the incident and the response. 
+Users should report any problems they encounter with storage on their instances to the Somerville admin team via email or Slack. This includes possible performance issues or connectivity issues. Once we have established the nature of the issue we will create an issue on this repo for tracking the incident and the response. We aim to respond to all reported issues within 24 business hours, and resolve them as soon as feasibly possible.
 
 Various factors can influence the performance and connectivity of storage to the instances. Identifying and diagnosing the problem requires first understanding the expected behaviour/performance versus what is being seen. The admin team will first check the underlying storage cluster and network for obvious issues, and if nothing is seen there we will likely need access to the impacted instances to examine their setup firsthand. Many storage performance issues occur at the OS/mount level and hence can only be resolved with fixes there.
 
