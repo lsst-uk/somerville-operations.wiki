@@ -3,4 +3,5 @@
 * Issues with overprovisioning of CephSSD pool resulted in system instabilities - we're working on quota limits at OpenStack level and on the Ceph system itself to prevnt this happening in the future
 * OpenStack upgrade tentatively scheduled for Dec11-4, issues?
 * Holiday support - Somerville team will check systems at regular intervals over the break, but may not be available to fix all problems (depending on seveuty and time required to resolve)
+* Social coffee/drinks on Dec 13th, from 4pm in the Higgs Cafe (assuming it's empty, if not we'll use my office)(I'll be giving Greg and Daniel a tour of the ROE beforehand if anyone wants to join)
 * User questions?
