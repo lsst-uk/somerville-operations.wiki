@@ -10,8 +10,8 @@ The Somerville Cloud is a service built on OpenStack and Ceph to provide STFC fu
 Upcoming downtimes, services upgrades, and related events include:
 
 
-* **<u>November 14-26</u>**: Hypervisor node upgrades from CentOS8 to Rocky9. Instances which can be live migrated will see no little/no disruption. Instances using ephemeral storage will need to be shutdown while their HV is updated and then restarted once the update is complete.
-* **<u>November 27-30</u>**: Somerville OpenStack upgrade from version Yoga to version Antelope. Major disruption to service availability as upgrades are performed on all service hosts and HVs. Services will be considered "at-risk" for the entirity of the of the upgrade window, though existing instances and deployments should remain online for most of the time. Instances using ephemeral disk will see downtimes when their HVs are upgraded.
+* **<u>December 1,6,8</u>**: Ceph node upgrades from CentOS8 to Rocky9. Minor IO slowness may be observed during these times, but no major dispruption is expected.
+* **<u>December 11-14</u>**: Somerville OpenStack upgrade from version Yoga to version Antelope. Major disruption to service availability as upgrades are performed on all service hosts and HVs. Services will be considered "at-risk" for the entirity of the of the upgrade window, though existing instances and deployments should remain online for most of the time. Instances using ephemeral disk will see downtimes when their HVs are upgraded.
 
 # User Documentation
 This wiki hosts the user documentation and related reference material for the Somerville Cloud. Here you will find:
