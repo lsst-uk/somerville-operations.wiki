@@ -1,7 +1,8 @@
 * Rocky9 upgrades of all Somerville complete
-* OpenStack upgrade to Antelope complete
+* OpenStack upgrade to Antelope complete. Open isssues:
    
-   * Open isssues:
+   * Magnum permissions issue: https://github.com/lsst-uk/somerville-operations/issues/149
 
 * Review of Somerville Service Definition Document
+* DoS mitigation strategies: do we want to apply nat'l blocks?
 * Date for social chat/drinks at ROE?
