@@ -28,5 +28,3 @@ Provide an explanatory note to help provide context to the request approver. Onc
 
 Once complete, the group you have enrolled in will be listed under the ‘Groups’ panel of your IRIS IAM profile dashboard.
 
-![iris-iam](https://github.com/lsst-uk/somerville-operations/assets/31930776/9e6abcf3-b77b-44e2-9206-a95e92db94bd)
-![iam-group](https://github.com/lsst-uk/somerville-operations/assets/31930776/f023000e-9e31-4785-8b34-92d82a64c656)
