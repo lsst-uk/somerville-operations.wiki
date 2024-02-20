@@ -27,6 +27,7 @@ The Somerville cloud provides ~1000 vCPUS and 2.5PB of disk storage to users.
 * Hypervisors
    
    * 8 x Dual AMD EPYC 7702 64-Core Processors, 1TB RAM
+   * 7 x Dual AMD EPYC 7513 32-Core Processors, 1TB RAM, 4 x 3.84TB NVMe SSD local disk
    * 4 x Dual Intel 28-core processors, 256GB RAM
 
 * Ceph Storage
