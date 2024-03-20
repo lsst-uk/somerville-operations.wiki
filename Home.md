@@ -10,8 +10,7 @@ The Somerville Cloud is a service built on OpenStack and Ceph to provide STFC fu
 Upcoming downtimes, services upgrades, and related events include:
 
 
-* **<u>December 13-20</u>**: Ceph node upgrades from CentOS8 to Rocky9. Minor IO slowness may be observed during these times, but no major dispruption is expected.
-* **<u>January 8-11</u>**: Somerville OpenStack upgrade from version Yoga to version Antelope. Major disruption to service availability as upgrades are performed on all service hosts and HVs. Services will be considered "at-risk" for the entirity of the of the upgrade window, though existing instances and deployments should remain online for most of the time. Instances using ephemeral disk will see downtimes when their HVs are upgraded.
+* **<u>April 22-25</u>**: Somervill will be completely offline due to power works at the ACF. Users should shutdown all instances on April 21st, and we will communicate when the system is back online and ready for use on or before April 22nd.
 
 # User Documentation
 This wiki hosts the user documentation and related reference material for the Somerville Cloud. Here you will find:
