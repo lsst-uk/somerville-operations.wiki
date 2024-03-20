@@ -10,7 +10,7 @@ The Somerville Cloud is a service built on OpenStack and Ceph to provide STFC fu
 Upcoming downtimes, services upgrades, and related events include:
 
 
-* **<u>April 22-25</u>**: Somervill will be completely offline due to power works at the ACF. Users should shutdown all instances on April 21st, and we will communicate when the system is back online and ready for use on or before April 22nd.
+* **<u>April 22-25</u>**: Somerville will be completely offline due to power works at the ACF. Users should shutdown all instances on April 21st, and we will communicate when the system is back online and ready for use on or before April 22nd.
 
 # User Documentation
 This wiki hosts the user documentation and related reference material for the Somerville Cloud. Here you will find:
