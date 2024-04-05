@@ -2,6 +2,12 @@ The Somerville admin team holds monthly user liaison meetings to update users on
 
 Past meeting agendas and notes:
 
+[April 2024 Meeting](https://github.com/lsst-uk/somerville-operations/wiki/April-2024-Meeting)
+
+[March 2024 Meeting](https://github.com/lsst-uk/somerville-operations/wiki/March-2024-Meeting)
+
+[February 2024 Meeting](https://github.com/lsst-uk/somerville-operations/wiki/February-2024-Meeting)
+
 [December 2023 Meeting](https://github.com/lsst-uk/somerville-operations/wiki/December-2023-Meeting)
 
 [October 2023 Meeting](https://github.com/lsst-uk/somerville-operations/wiki/User-Liason-Meeting-Oct23)
