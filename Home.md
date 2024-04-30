@@ -15,6 +15,8 @@ Upcoming downtimes, services upgrades, and related events include:
 # User Documentation
 This wiki hosts the user documentation and related reference material for the Somerville Cloud. Here you will find:
 
+* [Somerville Service Definition](https://lsst-uk.atlassian.net/wiki/spaces/LUSC/pages/3263561729/Somerville+Service+Strategy) - Summary of the service purposes, levels, and response times provided by Somerville Cloud
+
 * [User Guides](https://github.com/lsst-uk/somerville-operations/wiki/Somerville-User-Guides) - Instructions on how to operate your project on the cloud, request support, and related activities
 
 Monthly User Liason Meetings are held on the first Friday of every month
