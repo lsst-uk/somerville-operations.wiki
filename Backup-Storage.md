@@ -8,7 +8,7 @@ It should be noted that the backup cluster consists of older hardware, and the C
 
 The backup storage is currently only accessible through the OpenStack Manila service, allowing projects to create a 'Share' which can be mounted on their instances as CephFS. 
 
-How to create a backup share:
+**How to create a backup share:**
 
 1. Login to the Somerville Horizon GUI
 2. Under your project in the left menu, click on 'Share' -> 'Shares'
@@ -18,7 +18,7 @@ How to create a backup share:
 6. Use the drop-down menu to select "backup" as the 'Share Type'
 7. Click the "Create button at the bottom right of the dialog
 
-How to create the access key for a backup share:
+**How to create the access key for a backup share:**
 
 1. On the Horizon GUI, in the 'Shares' page, click the arrow button on the right side of the Share you created and select "Manage Rules"
 2. Click the "Add Rule" button on the top right
@@ -27,7 +27,7 @@ How to create the access key for a backup share:
 5. Put the name of the Share into the "Access to" text box
 6. Click the "Add" button on the bottom right of the dialog
 
-How to mount the backup share on an instance:
+**How to mount the backup share on an instance:**
 
 1. On the Horizon GUI, in the 'Shares' page, click on the linked name of the share you want to mount
 2. On your instance, install the 'ceph-common' (or equivalent) OS package
