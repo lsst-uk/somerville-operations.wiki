@@ -17,6 +17,8 @@ Each project will be given 3 publicly addressable IPs by default. If you require
 
 All Somerville public addresses sit behind a firewall which restricts access to some ports to known addresses. This includes SSH access to instances with public IPs. If you require more open access, please create an issue here with the port you wish to open, then range it should be opened to, and the reason for opening it. 
 
+The ports open on the firewall to the world are: 80 ,443, 5000, 6780, 8080-8084, 9092. Though see the note about Security Groups below before assuming these are visible to your instance.
+
 # Security Groups
 
 OpenStack security groups act like firewall rules for limiting access to/from instances. The default security group will allow all outgoing traffic but limits incoming traffic to port 22 for SSH. If you need to open up ports to outside access, or control access within your local networks, then you will need to create and manage your Security Groups accordingly.
