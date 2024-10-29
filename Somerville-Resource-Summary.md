@@ -18,7 +18,7 @@ The Somerville cloud is deployed through OpenStack with Storage provided by Ceph
    * magnum
    * neutron 
    * glance
-* [Ceph Pacific](https://docs.ceph.com/en/latest/releases/pacific/) 
+* [Ceph Quincy](https://docs.ceph.com/en/latest/releases/quincy/) 
 
 # Somerville Hardware Resources
 The Somerville cloud provides ~1000 vCPUS and 2.5PB of disk storage to users.
