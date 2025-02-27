@@ -4,9 +4,15 @@ Ensure environment is correctly set (e.g. application credentials set, openstack
 
 ### Deploy instance to specific hypervisor
 
-(modify and add server property flags appropriately)
+(modify and add server property flags appropriately. Each hypervisor with NVME local disk has a corresponding availability zone NVME-HV-[8-14])
 
-`openstack server create --availability-zone <availability-zone> --flavor small --image ubuntu-jammy --os-compute-api-version 2.74 --network test --boot-from-volume 20 test-server`
+`openstack server create --availability-zone NVME-HV-10 --flavor small --image ubuntu-jammy --os-compute-api-version 2.74 --network test --boot-from-volume 20 test-server`
+
+### Create co-located volume
+
+(modify and add volume property flags appropriately. --hint local_to_instance should point at the instance you wish to co-locate the volume with)
+
+`openstack volume create --type nvme --hint local_to_instance=a872ed4f-abb5-48fe-8a20-acc8ce7c7c2c --size 40`
 
 ### Create volume
 
