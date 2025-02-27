@@ -6,10 +6,9 @@ Ensure environment is correctly set (e.g. application credentials set, openstack
 
 (modify and add server property flags appropriately)
 
-`openstack server create --hypervisor-hostname sv-hpe-0-8 --flavor small --image ubuntu-jammy --os-compute-api-version 2.74 --network test --boot-from-volume 20 test-server`
+`openstack server create --availability-zone <availability-zone> --flavor small --image ubuntu-jammy --os-compute-api-version 2.74 --network test --boot-from-volume 20 test-server`
 
 ### Create volume
-
 
 (modify and add volume property flags appropriately)
 
