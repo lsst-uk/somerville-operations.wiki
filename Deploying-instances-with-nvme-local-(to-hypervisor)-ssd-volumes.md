@@ -16,6 +16,8 @@ Ensure environment is correctly set (e.g. application credentials set, openstack
 
 ### Create volume
 
+Alternatively, it may be easier to create the volume first in a way that searches for a hypervisor with sufficient capacity:
+
 (modify and add volume property flags appropriately)
 
 `openstack volume create --type nvme --size 20 test-nvme-volume`
