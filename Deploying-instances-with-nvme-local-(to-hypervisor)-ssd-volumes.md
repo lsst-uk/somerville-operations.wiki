@@ -26,9 +26,7 @@ Alternatively, it may be easier to create the volume first in a way that searche
 
 Attach volume to instance by selecting the volume in the openstack horizon web gui volume list, selecting 'manage attachments' from the top right drop down menu, and choosing the target instance from the 'attach to instance' drop down menu. 
 
-(Following is a WIP that does not work)
 
-`openstack volume attachment create --os-volume-api-version 3.27 test-nvme-volume test-server`
 
 
 ***
