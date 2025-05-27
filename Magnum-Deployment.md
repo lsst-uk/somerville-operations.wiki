@@ -66,3 +66,4 @@ openstack coe cluster create --cluster-template "$cluster_template" \
                              "$cluster_name"
 ```
 
+If unfamiliar, it is recommended to begin with this template, substituting at least the most recent kubernetes cluster template into the `cluster_template` variable assignment, replacing the keypair with one of your own. You will likely also want to modify master and node counts to your purposes.  
