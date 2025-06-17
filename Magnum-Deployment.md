@@ -3,6 +3,10 @@ To deploy via magnum, you'll first need to construct an environment that can acc
 * https://docs.openstack.org/magnum/latest/user/#python-client
 * https://github.com/lsst-uk/somerville-operations/wiki/os-cli-usage
 
+PLEASE NOTE!
+
+**_To use Magnum you will need to either generate your application credential (RC file) through the Project>API Access page rather than Identity>Application Credentials. _**
+
 Once this has been established, you can use commands to interact with container orchestration engine (magnum):
 
 ```
