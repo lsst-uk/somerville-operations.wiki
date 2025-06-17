@@ -5,7 +5,7 @@ To deploy via magnum, you'll first need to construct an environment that can acc
 
 PLEASE NOTE!
 
-**_To use Magnum you will need to either generate your application credential (RC file) through the Project>API Access page rather than Identity>Application Credentials. _**
+**To use Magnum you will need to either generate your application credential (RC file) through the Project>API Access page rather than Identity>Application Credentials. **
 
 Once this has been established, you can use commands to interact with container orchestration engine (magnum):
 
