@@ -14,6 +14,7 @@
 * [Deploying with Terraform](https://github.com/lsst-uk/somerville-operations/wiki/Terraform-Deployment) - How to use Terraform for deploying multiple instances.
 * [Deploying with Magnum](https://github.com/lsst-uk/somerville-operations/wiki/Magnum-Deployment) - How to use Magnum for deploying multiple instances.
 * [Using object storage](https://github.com/lsst-uk/somerville-operations/wiki/Object-Store) - How to use Swift and S3 object store APIs.
+* [Updating CephFS Mounts](https://github.com/lsst-uk/somerville-operations/wiki/Update-CephFS) - How to update instances to latest CephFS version.
 
 # Troubleshooting
 
