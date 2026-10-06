@@ -20,26 +20,26 @@ This page explains how to update the Ceph packages on your instances to use the 
 
 ***
 Rocky9 ceph.repo file contents:
-`[ceph]
-name=Ceph packages for $basearch
-baseurl=https://download.ceph.com/rpm-tentacle/el9/$basearch
-enabled=1
-priority=2
-gpgcheck=1
-gpgkey=https://download.ceph.com/keys/release.asc
+    [ceph]
+    name=Ceph packages for $basearch
+    baseurl=https://download.ceph.com/rpm-tentacle/el9/$basearch
+    enabled=1
+    priority=2
+    gpgcheck=1
+    gpgkey=https://download.ceph.com/keys/release.asc
 
-[ceph-noarch]
-name=Ceph noarch packages
-baseurl=https://download.ceph.com/rpm-tentacle/el9/noarch
-enabled=1
-priority=2
-gpgcheck=1
-gpgkey=https://download.ceph.com/keys/release.asc
+    [ceph-noarch]
+    name=Ceph noarch packages
+    baseurl=https://download.ceph.com/rpm-tentacle/el9/noarch
+    enabled=1
+    priority=2
+    gpgcheck=1
+    gpgkey=https://download.ceph.com/keys/release.asc
 
-[ceph-source]
-name=Ceph source packages
-baseurl=https://download.ceph.com/rpm-tentacle/el9/SRPMS
-enabled=0
-priority=2
-gpgcheck=1
-gpgkey=https://download.ceph.com/keys/release.asc`
+    [ceph-source]
+    name=Ceph source packages
+    baseurl=https://download.ceph.com/rpm-tentacle/el9/SRPMS
+    enabled=0
+    priority=2
+    gpgcheck=1
+    gpgkey=https://download.ceph.com/keys/release.asc`
