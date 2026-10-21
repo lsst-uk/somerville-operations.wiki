@@ -15,3 +15,9 @@ By registering as a Somerville Cloud user you shall be deemed to accept these co
 12.	We may make changes in the service at any time, without prior notice when deemed essential.
 13.	The service is provided on a best efforts basis, and availability cannot be guaranteed. In legal terms, this means that we are excluding all warranties and conditions applying to the service, including those implied by law.
 14.	We will aim to provide useful and correct advice, but we can’t guarantee this. Ultimately you are responsible for your use of any advice or information we may give you. In legal terms, this means that we expressly disclaim any and all liability for all representations, statements, conditions or warranties to that or any other effect except to the extent that such liability may not be lawfully excluded.
+
+## AI and AI Agents
+1. You are liable for any actions taken by AI programs or agents which you have given access to login/authorisation credentials.
+2. AI Agents should not be given credentials which can be used to generate further credentials, without explicit written permission from the Somerville administration team.
+3. The Somerville administration team reserves the right to block access or turn off any instances (or entire projects) exhibiting problematic behaviour as the result of AI activity without prior consultation where necessary to maintain service security and stability.
+4. Any projects which plan to host pubic facing AI tools or agents on Somerville need to consult our admin team first to discuss security concerns and mitigations in place to prevent bad behaviour. 
