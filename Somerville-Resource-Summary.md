@@ -1,7 +1,7 @@
 # Somerville Infrastructure Services
 The Somerville cloud is deployed through OpenStack with Storage provided by Ceph.
 
-* [OpenStack 2026.1 Gazpacho](https://releases.openstack.org/gazpacho/index.html) - Available services:
+* [OpenStack Gazpacho](https://docs.openstack.org/2026.1/index.html) - Available services:
 
    * octavia
    * heat
@@ -18,7 +18,7 @@ The Somerville cloud is deployed through OpenStack with Storage provided by Ceph
    * magnum
    * neutron 
    * glance
-* [Ceph version 20.2.4 'Tentacle'](https://docs.ceph.com/en/latest/releases/tentacle/) 
+* [Ceph Tentacle](https://docs.ceph.com/en/latest/releases/tentacle/) 
 
 # Somerville Hardware Resources
 The Somerville cloud provides ~12000 vCPUS (at two vCPUs per core by oversubscription) and ~14.5PB of disk storage to users.
