@@ -1,7 +1,7 @@
 # Somerville Infrastructure Services
 The Somerville cloud is deployed through OpenStack with Storage provided by Ceph.
 
-* [OpenStack Gazpacho](https://releases.openstack.org/gazpacho/index.html) - Available services:
+* [OpenStack 2026.1 Gazpacho](https://releases.openstack.org/gazpacho/index.html) - Available services:
 
    * octavia
    * heat
