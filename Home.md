@@ -10,8 +10,6 @@ The Somerville Cloud is a service built on OpenStack and Ceph to provide STFC fu
 Upcoming downtimes, services upgrades, and related events include:
 
 
-* **<u>April 2026</u>**: Somerville switches will be getting an OS upgrade requiring an at-risk period, dates to be announced.
-
 # User Documentation
 This wiki hosts the user documentation and related reference material for the Somerville Cloud. Here you will find:
 
